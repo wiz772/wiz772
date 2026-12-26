@@ -4,5 +4,5 @@
 <p align="center">
   <i>"Dilige et quod vis fac."</i>
   <br/>
-  — Saint Augustine
+  — Saint Augustin
 </p>
